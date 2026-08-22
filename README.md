@@ -212,5 +212,13 @@ Because this project uses parameter-driven data sources:
 ---
 
 ## 👤 Author
-**Apex Retail BI & Analytics Engineering Team**  
-*Built for Enterprise Portfolios and Business Intelligence Demonstrations.*
+**Hajer ([@Hejer2](https://github.com/Hejer2))**  
+*Power BI Developer & Business Intelligence Analytics Specialist*  
+
+* **GitHub:** [https://github.com/Hejer2](https://github.com/Hejer2)  
+* **Repository:** [https://github.com/Hejer2/powerbi-ecommerce-analytics](https://github.com/Hejer2/powerbi-ecommerce-analytics)  
+* **Email:** [hajerjb2@gmail.com](mailto:hajerjb2@gmail.com)  
+
+---
+*Developed as an Enterprise End-to-End Power BI Portfolio Project.*
+
