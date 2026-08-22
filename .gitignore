@@ -1,0 +1,66 @@
+# ==============================================================================
+# Git Ignore Configuration - E-Commerce Power BI & Python Analytics Project
+# ==============================================================================
+
+# --- Power BI Desktop Runtime, Cache & Locks ---
+*.tmp
+*.temp
+*.lock
+*.pbit.tmp
+AutoSave*.pbix
+AutoSave*.pbit
+~$*
+
+# --- Power BI Project Backup & Scratch Directories ---
+powerbi_project_backup_*
+scratch/
+.system_generated/
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Jupyter Notebooks & Data Profiling ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- OS & IDE Metadata ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Nn]otebook.log
+*~
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Environment & Secret Files ---
+.env
+.env.*
+secrets.json
+credentials.json

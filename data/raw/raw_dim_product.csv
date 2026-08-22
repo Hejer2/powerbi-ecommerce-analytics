@@ -1,0 +1,81 @@
+ProductKey,ProductID,SKU,ProductName,Category,Subcategory,Brand,UnitCost,StandardUnitPrice,PriceTier
+1,PROD-0001,CONS-AUD-001,Wireless Noise-Cancelling Headphones,Consumer Electronics,Audio,ApexSound,65.0,129.99,Mid-Range
+2,PROD-0002,CONS-AUD-002,True Wireless Earbuds Pro,Consumer Electronics,Audio,ApexSound,45.0,89.99,Mid-Range
+3,PROD-0003,CONS-AUD-003,Portable Bluetooth Speaker,Consumer Electronics,Audio,ApexSound,30.0,59.99,Mid-Range
+4,PROD-0004,CONS-AUD-004,Hi-Fi Soundbar System,Consumer Electronics,Audio,AuraSound,110.0,219.99,Premium
+5,PROD-0005,CONS-AUD-005,Studio Monitor Headphones,Consumer Electronics,Audio,AuraSound,80.0,159.99,Premium
+6,PROD-0006,CONS-SMA-006,Smart Wi-Fi Security Camera,Consumer Electronics,Smart Home,HomeVibe,35.0,69.99,Mid-Range
+7,PROD-0007,CONS-SMA-007,Smart LED Ambient Light Strip,Consumer Electronics,Smart Home,LuminHome,15.0,34.99,Budget
+8,PROD-0008,CONS-SMA-008,Smart Thermostat Control Hub,Consumer Electronics,Smart Home,LuminHome,75.0,149.99,Mid-Range
+9,PROD-0009,CONS-SMA-009,Smart Video Doorbell HD,consumer electronics,Smart Home,HomeVibe,55.0,119.99,Mid-Range
+10,PROD-0010,CONS-SMA-010,Smart Plug 4-Pack,Consumer Electronics,Smart Home,LuminHome,18.0,39.99,Budget
+11,PROD-0011,CONS-ACC-011,Fast Wireless Charging Stand 3-in-1,consumer electronics,Accessories,TechPro,20.0,44.99,Budget
+12,PROD-0012,CONS-ACC-012,USB-C Multi-Port Docking Station,Consumer Electronics,Accessories,TechPro,38.0,79.99,Mid-Range
+13,PROD-0013,CONS-ACC-013,MagSafe Power Bank 10000mAh,Consumer Electronics,Accessories,TechPro,22.0,49.99,Budget
+14,PROD-0014,CONS-ACC-014,Braided High-Speed HDMI 2.1 Cable,Consumer Electronics,Accessories,TechPro,8.0,19.99,Budget
+15,PROD-0015,CONS-ACC-015,Ergonomic Vertical Wireless Mouse,Consumer Electronics,Accessories,TechPro,25.0,54.99,Mid-Range
+16,PROD-0016,CONS-WEA-016,Apex Fitness Tracker Band,Consumer Electronics,Wearables,FitPulse,28.0,59.99,Mid-Range
+17,PROD-0017,CONS-WEA-017,Pro GPS Smartwatch Active,Consumer Electronics,Wearables,FitPulse,95.0,199.99,Premium
+18,PROD-0018,CONS-WEA-018,Smart Sleep Monitoring Ring,Consumer Electronics,Wearables,FitPulse,85.0,179.99,Premium
+19,PROD-0019,CONS-WEA-019,Heart Rate Chest Sensor Strap,Consumer Electronics,Wearables,FitPulse,30.0,64.99,Mid-Range
+20,PROD-0020,CONS-WEA-020,Rugged Outdoor Explorer Smartwatch,Consumer Electronics,Wearables,FitPulse,140.0,289.99,Premium
+21,PROD-0021,HOME-KIT-021,Stainless Steel Chef Knife Set 6-Piece,Home & Living,Kitchenware,ChefMaster,40.0,89.99,Mid-Range
+22,PROD-0022,HOME-KIT-022,Digital Air Fryer XL 5.8Qt,Home & Living,Kitchenware,ChefMaster,50.0,109.99,Mid-Range
+23,PROD-0023,HOME-KIT-023,Pour-Over Gooseneck Electric Kettle,Home & Living,Kitchenware,NordicLiving,32.0,69.99,Mid-Range
+24,PROD-0024,HOME-KIT-024,Non-Stick Ceramic Frying Pan 10-Inch,Home & Living,Kitchenware,ChefMaster,22.0,49.99,Budget
+25,PROD-0025,HOME-KIT-025,Cast Iron Dutch Oven 6-Quart,Home & Living,Kitchenware,NordicLiving,48.0,99.99,Mid-Range
+26,PROD-0026,HOME-LIG-026,Modern Arc Floor Lamp Brushed Steel,Home & Living,Lighting,LuminHome,55.0,129.99,Mid-Range
+27,PROD-0027,HOME-LIG-027,Minimalist Dimmable Desk Lamp,Home & Living,Lighting,LuminHome,24.0,54.99,Mid-Range
+28,PROD-0028,HOME-LIG-028,Pendant Glass Ceiling Fixture,Home & Living,Lighting,NordicLiving,42.0,89.99,Mid-Range
+29,PROD-0029,HOME-LIG-029,Solar Outdoor Pathway Lights 6-Pack,Home & Living,Lighting,LuminHome,20.0,45.99,Budget
+30,PROD-0030,HOME-LIG-030,Under-Cabinet Motion Sensor LED Bar,Home & Living,Lighting,LuminHome,14.0,32.99,Budget
+31,PROD-0031,HOME-HOM-031,Handwoven Textured Wool Area Rug 5x7,Home & Living,Home Decor,NordicLiving,70.0,169.99,Premium
+32,PROD-0032,HOME-HOM-032,Modern Geometric Ceramic Vase Set,Home & Living,Home Decor,AuraDecor,18.0,42.99,Budget
+33,PROD-0033,HOME-HOM-033,Framed Abstract Canvas Wall Art 3-Piece,Home & Living,Home Decor,AuraDecor,45.0,99.99,Mid-Range
+34,PROD-0034,HOME-HOM-034,Velvet Accent Throw Pillow Set of 2,Home & Living,Home Decor,AuraDecor,12.0,29.99,Budget
+35,PROD-0035,HOME-HOM-035,Aromatherapy Ultrasonic Diffuser,Home & Living,Home Decor,AuraDecor,16.0,39.99,Budget
+36,PROD-0036,HOME-ORG-036,Bamboo Drawer Divider Organizers 4-Pack,Home & Living,Organization,CleanSpace,10.0,24.99,Budget
+37,PROD-0037,HOME-ORG-037,Heavy-Duty Garment Storage Rack,Home & Living,Organization,CleanSpace,35.0,79.99,Mid-Range
+38,PROD-0038,HOME-ORG-038,Stackable Clear Shoe Box Containers 6-Pack,Home & Living,Organization,CleanSpace,22.0,49.99,Budget
+39,PROD-0039,HOME-ORG-039,Rotating 2-Tier Lazy Susan Organizer,Home & Living,Organization,CleanSpace,12.0,27.99,Budget
+40,PROD-0040,HOME-ORG-040,Collapsible Linen Storage Bins 3-Pack,Home & Living,Organization,CleanSpace,15.0,34.99,Budget
+41,PROD-0041,APPA-MEN-041,Classic Oxford Cotton Button-Down Shirt,Apparel & Footwear,Men's Apparel,UrbanStyle,18.0,44.99,Budget
+42,PROD-0042,APPA-MEN-042,Slim-Fit Stretch Chino Pants,Apparel & Footwear,Men's Apparel,UrbanStyle,22.0,54.99,Mid-Range
+43,PROD-0043,APPA-MEN-043,Merino Wool Crewneck Sweater,Apparel & Footwear,Men's Apparel,NordicWear,38.0,89.99,Mid-Range
+44,PROD-0044,APPA-MEN-044,Waterproof Windbreaker Rain Jacket,Apparel & Footwear,Men's Apparel,PeakGear,42.0,99.99,Mid-Range
+45,PROD-0045,APPA-MEN-045,Premium Pima Cotton T-Shirt 3-Pack,Apparel & Footwear,Men's Apparel,UrbanStyle,16.0,39.99,Budget
+46,PROD-0046,APPA-WOM-046,High-Waisted Seamless Yoga Leggings,Apparel & Footwear,Women's Apparel,UrbanStyle,16.0,42.99,Budget
+47,PROD-0047,APPA-WOM-047,Oversized Knit Cardigan Sweater,Apparel & Footwear,Women's Apparel,NordicWear,28.0,69.99,Mid-Range
+48,PROD-0048,APPA-WOM-048,Breathable Linen Wrap Summer Dress,Apparel & Footwear,Women's Apparel,UrbanStyle,26.0,64.99,Mid-Range
+49,PROD-0049,APPA-WOM-049,Tailored Double-Breasted Blazer,Apparel & Footwear,Women's Apparel,UrbanStyle,48.0,119.99,Mid-Range
+50,PROD-0050,APPA-WOM-050,Relaxed Fit Fleece Hoodie Pullover,apparel & footwear,Women's Apparel,UrbanStyle,20.0,49.99,Budget
+51,PROD-0051,APPA-ATH-051,Moisture-Wicking Athletic Running Shorts,Apparel & Footwear,Athleisure,FitPulse,12.0,29.99,Budget
+52,PROD-0052,APPA-ATH-052,Compression Training Long-Sleeve Shirt,Apparel & Footwear,Athleisure,FitPulse,15.0,36.99,Budget
+53,PROD-0053,APPA-ATH-053,Lightweight Running Performance Cap,Apparel & Footwear,Athleisure,FitPulse,8.0,21.99,Budget
+54,PROD-0054,APPA-ATH-054,Thermal Fleece Jogger Sweatpants,Apparel & Footwear,Athleisure,FitPulse,22.0,52.99,Mid-Range
+55,PROD-0055,APPA-ATH-055,Padded Sports Bra High-Impact,Apparel & Footwear,Athleisure,FitPulse,14.0,34.99,Budget
+56,PROD-0056,APPA-OUT-056,Waterproof Trail Hiking Boots,Apparel & Footwear,Outdoor Gear,PeakGear,55.0,139.99,Mid-Range
+57,PROD-0057,APPA-OUT-057,Packable Down Camping Blanket,Apparel & Footwear,Outdoor Gear,PeakGear,32.0,74.99,Mid-Range
+58,PROD-0058,APPA-OUT-058,Ultra-Lightweight 35L Daypack Backpack,Apparel & Footwear,Outdoor Gear,PeakGear,28.0,69.99,Mid-Range
+59,PROD-0059,APPA-OUT-059,Trekking Poles Ergonomic Aluminum Pair,Apparel & Footwear,Outdoor Gear,PeakGear,18.0,44.99,Budget
+60,PROD-0060,APPA-OUT-060,Insulated Stainless Steel Flask 32oz,Apparel & Footwear,Outdoor Gear,PeakGear,12.0,29.99,Budget
+61,PROD-0061,HEAL-GRO-061,Precision Beard & Hair Trimmer Kit,Health & Personal Care,Grooming,PureGroom,24.0,54.99,Mid-Range
+62,PROD-0062,HEAL-GRO-062,Electric Sonic Toothbrush with 4 Heads,Health & Personal Care,Grooming,PureGroom,30.0,69.99,Mid-Range
+63,PROD-0063,HEAL-GRO-063,Safety Razor Stainless Steel Shaving Set,Health & Personal Care,Grooming,PureGroom,16.0,39.99,Budget
+64,PROD-0064,HEAL-GRO-064,Ionic Tourmaline Hair Dryer 1875W,Health & Personal Care,Grooming,PureGroom,35.0,79.99,Mid-Range
+65,PROD-0065,HEAL-GRO-065,Professional Ceramic Hair Straightener,Health & Personal Care,Grooming,PureGroom,32.0,74.99,Mid-Range
+66,PROD-0066,HEAL-WEL-066,Deep Tissue Percussion Massage Gun,Health & Personal Care,Wellness,VitalCare,45.0,109.99,Mid-Range
+67,PROD-0067,HEAL-WEL-067,Acupressure Mat & Pillow Neck Reliever,Health & Personal Care,Wellness,VitalCare,14.0,34.99,Budget
+68,PROD-0068,HEAL-WEL-068,Weighted Sleep Blanket 15lbs,Health & Personal Care,Wellness,VitalCare,38.0,84.99,Mid-Range
+69,PROD-0069,HEAL-WEL-069,Foot Reflexology Heated Massager,Health & Personal Care,Wellness,VitalCare,40.0,94.99,Mid-Range
+70,PROD-0070,HEAL-WEL-070,Ergonomic Memory Foam Cervical Pillow,Health & Personal Care,Wellness,VitalCare,20.0,49.99,Budget
+71,PROD-0071,HEAL-NUT-071,Plant-Based Organic Protein Powder 2lb,Health & Personal Care,Nutrition,NutriPure,18.0,39.99,Budget
+72,PROD-0072,HEAL-NUT-072,Daily Multivitamin & Mineral Gummies 120ct,Health & Personal Care,Nutrition,NutriPure,10.0,24.99,Budget
+73,PROD-0073,HEAL-NUT-073,High-Potency Omega-3 Fish Oil 120ct,Health & Personal Care,Nutrition,NutriPure,12.0,28.99,Budget
+74,PROD-0074,HEAL-NUT-074,Organic Hydration Electrolyte Powder 30-Pk,Health & Personal Care,Nutrition,NutriPure,11.0,26.99,Budget
+75,PROD-0075,HEAL-NUT-075,Organic Ashwagandha & Stress Support 60ct,Health & Personal Care,Nutrition,NutriPure,9.0,22.99,Budget
+76,PROD-0076,HEAL-SKI-076,Hydrating Hyaluronic Acid Serum 2oz,Health & Personal Care,Skincare,PureSkin,12.0,29.99,Budget
+77,PROD-0077,HEAL-SKI-077,Vitamin C Brightening Facial Moisturizer,Health & Personal Care,Skincare,PureSkin,14.0,34.99,Budget
+78,PROD-0078,HEAL-SKI-078,Mineral Sunscreen SPF 50 Broad Spectrum,Health & Personal Care,Skincare,PureSkin,10.0,24.99,Budget
+79,PROD-0079,HEAL-SKI-079,Gentle Exfoliating Cleanser Gel 6oz,Health & Personal Care,Skincare,PureSkin,9.0,21.99,Budget
+80,PROD-0080,HEAL-SKI-080,Overnight Retinol Repair Night Cream 1.7oz,Health & Personal Care,Skincare,PureSkin,16.0,39.99,Budget

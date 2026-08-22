@@ -1,0 +1,51 @@
+LocationKey,LocationID,City,StateProvince,Country,Region,PostalCode
+1,LOC-001,New York,New York,United States,North America,10001
+2,LOC-002,Los Angeles,California,United States,North America,90001
+3,LOC-003,Chicago,Illinois,United States,North America,60601
+4,LOC-004,Houston,Texas,United States,North America,77001
+5,LOC-005,Phoenix,Arizona,United States,North America,85001
+6,LOC-006,Philadelphia,Pennsylvania,United States,North America,19101
+7,LOC-007,San Antonio,Texas,United States,North America,78201
+8,LOC-008,San Diego,California,United States,North America,92101
+9,LOC-009,Dallas,Texas,United States,North America,75201
+10,LOC-010,San Jose,California,United States,North America,95101
+11,LOC-011,Austin,Texas,United States,North America,73301
+12,LOC-012,Seattle,Washington,United States,North America,98101
+13,LOC-013,Denver,Colorado,United States,North America,80201
+14,LOC-014,Boston,Massachusetts,United States,North America,02101
+15,LOC-015,Miami,Florida,United States,North America,33101
+16,LOC-016,Atlanta,Georgia,United States,North America,30301
+17,LOC-017,San Francisco,California,United States,North America,94101
+18,LOC-018,Toronto,Ontario,Canada,North America,M5H 2N2
+19,LOC-019,Montreal,Quebec,Canada,North America,H2Y 1C6
+20,LOC-020,Vancouver,British Columbia,Canada,North America,V6B 1A1
+21,LOC-021,Calgary,Alberta,Canada,North America,T2P 1J9
+22,LOC-022,Ottawa,Ontario,Canada,North America,K1P 1J1
+23,LOC-023,London,Greater London,United Kingdom,Europe,EC1A 1BB
+24,LOC-024,Manchester,Greater Manchester,United Kingdom,Europe,M1 1AE
+25,LOC-025,Birmingham,West Midlands,United Kingdom,Europe,B1 1AA
+26,LOC-026,Leeds,West Yorkshire,United Kingdom,Europe,LS1 1UR
+27,LOC-027,Glasgow,Scotland,United Kingdom,Europe,G1 1XQ
+28,LOC-028,Edinburgh,Scotland,United Kingdom,Europe,EH1 1YZ
+29,LOC-029,Bristol,Bristol,United Kingdom,Europe,BS1 1AA
+30,LOC-030,Berlin,Berlin,Germany,Europe,10115
+31,LOC-031,Munich,Bavaria,Germany,Europe,80331
+32,LOC-032,Hamburg,Hamburg,Germany,Europe,20095
+33,LOC-033,Frankfurt,Hesse,Germany,Europe,60311
+34,LOC-034,Cologne,North Rhine-Westphalia,Germany,Europe,50667
+35,LOC-035,Stuttgart,Baden-Wurttemberg,Germany,Europe,70173
+36,LOC-036,Dusseldorf,North Rhine-Westphalia,Germany,Europe,40213
+37,LOC-037,Paris,Ile-de-France,France,Europe,75001
+38,LOC-038,Lyon,Auvergne-Rhone-Alpes,France,Europe,69001
+39,LOC-039,Marseille,Provence-Alpes-Cote d Azur,France,Europe,13001
+40,LOC-040,Toulouse,Occitanie,France,Europe,31000
+41,LOC-041,Nice,Provence-Alpes-Cote d Azur,France,Europe,06000
+42,LOC-042,Nantes,Pays de la Loire,France,Europe,44000
+43,LOC-043,Bordeaux,Nouvelle-Aquitaine,France,Europe,33000
+44,LOC-044,Amsterdam,North Holland,Netherlands,Europe,1012 JS
+45,LOC-045,Rotterdam,South Holland,Netherlands,Europe,3011 AA
+46,LOC-046,The Hague,South Holland,Netherlands,Europe,2511 AA
+47,LOC-047,Utrecht,Utrecht,Netherlands,Europe,3511 AA
+48,LOC-048,Eindhoven,North Brabant,Netherlands,Europe,5611 AA
+49,LOC-049,Groningen,Groningen,Netherlands,Europe,9712 AA
+50,LOC-050,Tilburg,North Brabant,Netherlands,Europe,5038 AA

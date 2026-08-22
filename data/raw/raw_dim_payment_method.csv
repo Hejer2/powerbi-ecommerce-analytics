@@ -1,0 +1,6 @@
+PaymentMethodKey,PaymentMethodID,PaymentMethodName,PaymentCategory
+1,PM-01,Credit Card,Card
+2,PM-02,Debit Card,Card
+3,PM-03,PayPal,Digital Wallet
+4,PM-04,Buy Now Pay Later (Klarna),Financing/BNPL
+5,PM-05,Bank Transfer,Direct Bank

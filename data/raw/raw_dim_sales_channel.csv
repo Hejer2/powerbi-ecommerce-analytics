@@ -1,0 +1,5 @@
+ChannelKey,ChannelID,ChannelName,ChannelType
+1,CH-01,Website,Direct B2C
+2,CH-02,Mobile App,Direct B2C
+3,CH-03,B2B Wholesale,B2B
+4,CH-04,Affiliate,Partner/Indirect
