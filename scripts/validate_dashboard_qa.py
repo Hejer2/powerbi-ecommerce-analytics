@@ -1,3 +1,5 @@
+from pathlib import Path
+import os
 """
 Apex Retail Group - Dashboard Design QA & Field Mapping Verification Script
 Phase 6: Automated Quality Assurance for Dashboard Visual Specifications

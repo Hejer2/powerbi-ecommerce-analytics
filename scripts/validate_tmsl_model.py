@@ -1,3 +1,5 @@
+from pathlib import Path
+import os
 """
 Apex Retail Group - Comprehensive TMSL Model & PBIP Structure Validator
 Validates model.bim schema, expressions, partitions, measures, relationships,

@@ -1,3 +1,5 @@
+from pathlib import Path
+import os
 """
 Apex Retail Group - Comprehensive Data Validation Script (Audited & Exact)
 Phase 3: Automated Quality & Integrity Verification Pipeline
@@ -7,10 +9,11 @@ import csv
 import sys
 from collections import defaultdict
 
-DATA_DIR = r"c:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = os.path.join(str(REPO_ROOT), "data", "raw")
 
 def load_csv(filename):
-    with open(f"{DATA_DIR}\\{filename}", "r", encoding="utf-8") as f:
+    with open(os.path.join(DATA_DIR, filename), "r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         return list(reader)
 

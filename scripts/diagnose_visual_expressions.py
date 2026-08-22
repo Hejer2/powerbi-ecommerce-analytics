@@ -1,3 +1,5 @@
+from pathlib import Path
+import os
 """
 Apex Retail Group - Diagnostic Script for Visual Formatting Expressions in report.json
 Inspects all objects, fills, colors, font sizes, and titles across all visuals in report.json.

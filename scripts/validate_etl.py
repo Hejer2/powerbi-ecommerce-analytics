@@ -1,3 +1,5 @@
+from pathlib import Path
+import os
 """
 Apex Retail Group - Post-ETL Quality & Integrity Validation Script (Audited & Itemized)
 Phase 4: Verification of Processed Analytical Tables
