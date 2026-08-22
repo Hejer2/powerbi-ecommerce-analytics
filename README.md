@@ -4,6 +4,7 @@
 [![Power BI](https://img.shields.io/badge/Power_BI_Desktop-2.157-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Analysis Services](https://img.shields.io/badge/Engine-VertiPaq_V3-0078D4?logo=microsoft)](https://learn.microsoft.com/en-us/analysis-services/)
 [![Python](https://img.shields.io/badge/ETL_Engine-Python_3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![CI/CD Pipeline](https://github.com/Hejer2/powerbi-ecommerce-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/Hejer2/powerbi-ecommerce-analytics/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---

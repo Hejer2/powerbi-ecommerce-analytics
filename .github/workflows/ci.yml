@@ -1,0 +1,51 @@
+name: CI/CD Quality Assurance & Model Validation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-bi-solution:
+    name: Validate Data, TMSL Model & Report AST
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Step 1 - Python Syntax & Compilation Verification
+        run: python -m compileall -q scripts
+
+      - name: Step 2 - Raw & Processed Data Integrity Checks
+        run: python scripts/validate_data.py
+
+      - name: Step 3 - ETL Pipeline Transformation Validation
+        run: python scripts/validate_etl.py
+
+      - name: Step 4 - Power BI PBIP & TMSL Model Schema Validation
+        run: python scripts/validate_tmsl_model.py
+
+      - name: Step 5 - DAX Measure Logic & Financial Math Reconciliation
+        run: python scripts/validate_dax_logic.py
+
+      - name: Step 6 - Report AST & Visual Formatting Expression Validation
+        run: python scripts/diagnose_visual_expressions.py
+
+      - name: Step 7 - End-to-End Dashboard QA & KPI Dimension Assertions
+        run: python scripts/validate_dashboard_qa.py
+
+      - name: Step 8 - Master CI Suite Runner Verification
+        run: python scripts/run_all_ci_checks.py
