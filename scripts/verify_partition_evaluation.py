@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Comprehensive M Partition Evaluation & Row Count Verifier
 Evaluates all 8 table sources and M transformations against the raw data directory
@@ -8,7 +9,7 @@ import os
 import json
 import csv
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 BIM_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")
 
 print("=" * 80)
@@ -24,7 +25,7 @@ model = bim_data["model"]
 expressions = model.get("expressions", [])
 folder_param = next((e for e in expressions if e.get("name") == "FolderPath"), None)
 assert folder_param is not None, "Missing FolderPath parameter"
-raw_dir = r"C:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+raw_dir = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 print(f"\n1. Parameter 'FolderPath' Resolution:")
 print(f"   -> Value in model.bim: {folder_param['expression'][0]}")
 print(f"   -> Target Directory on Disk: {raw_dir} (Exists: {os.path.exists(raw_dir)})")

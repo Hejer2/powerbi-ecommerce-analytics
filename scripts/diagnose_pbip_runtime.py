@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Diagnostic Script for Power BI Desktop PBIP Runtime Errors
 Investigates:
@@ -9,7 +10,7 @@ import os
 import json
 import glob
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 PBIP_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.pbip")
 REPORT_DIR = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Report")
 DATASET_DIR = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset")

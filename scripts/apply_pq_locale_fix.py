@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Apply Power Query en-US Culture Parameter in model.bim
 Modifies ONLY the Table.TransformColumnTypes lines for DimProduct, FactSales, and FactReturns.
@@ -6,7 +7,7 @@ Modifies ONLY the Table.TransformColumnTypes lines for DimProduct, FactSales, an
 import json
 import os
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 BIM_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")
 
 with open(BIM_PATH, "r", encoding="utf-8") as f:

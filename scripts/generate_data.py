@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 """
 Apex Retail Group - Synthetic Data Generation Script (Calibrated & Audited)
 Phase 3: Production-Grade RAW CSV Dataset Generator
@@ -11,7 +13,7 @@ from collections import defaultdict
 # Fixed seed for deterministic, reproducible results
 random.seed(101)
 
-DATA_DIR = r"c:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+DATA_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 
 print("Starting Calibrated Phase 3 Synthetic Data Generation...")
 
@@ -54,7 +56,7 @@ while curr <= end_date:
     })
     curr += datetime.timedelta(days=1)
 
-with open(f"{DATA_DIR}\\raw_dim_date.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_dim_date.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(date_records[0].keys()))
     writer.writeheader()
     writer.writerows(date_records)
@@ -143,7 +145,7 @@ for idx, loc in enumerate(location_master, start=1):
         "PostalCode": postal
     })
 
-with open(f"{DATA_DIR}\\raw_dim_location.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_dim_location.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(location_records[0].keys()))
     writer.writeheader()
     writer.writerows(location_records)
@@ -159,7 +161,7 @@ channels = [
     {"ChannelKey": 3, "ChannelID": "CH-03", "ChannelName": "B2B Wholesale", "ChannelType": "B2B"},
     {"ChannelKey": 4, "ChannelID": "CH-04", "ChannelName": "Affiliate", "ChannelType": "Partner/Indirect"}
 ]
-with open(f"{DATA_DIR}\\raw_dim_sales_channel.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_dim_sales_channel.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(channels[0].keys()))
     writer.writeheader()
     writer.writerows(channels)
@@ -171,7 +173,7 @@ payment_methods = [
     {"PaymentMethodKey": 4, "PaymentMethodID": "PM-04", "PaymentMethodName": "Buy Now Pay Later (Klarna)", "PaymentCategory": "Financing/BNPL"},
     {"PaymentMethodKey": 5, "PaymentMethodID": "PM-05", "PaymentMethodName": "Bank Transfer", "PaymentCategory": "Direct Bank"}
 ]
-with open(f"{DATA_DIR}\\raw_dim_payment_method.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_dim_payment_method.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(payment_methods[0].keys()))
     writer.writeheader()
     writer.writerows(payment_methods)
@@ -297,7 +299,7 @@ for cat, subcats in categories_spec.items():
             })
             p_key += 1
 
-with open(f"{DATA_DIR}\\raw_dim_product.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_dim_product.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(product_records[0].keys()))
     writer.writeheader()
     writer.writerows(product_records)
@@ -367,7 +369,7 @@ for c_key in range(1, 10001):
         "RegistrationDate": reg_date_raw
     })
 
-with open(f"{DATA_DIR}\\raw_dim_customer.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_dim_customer.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(customer_records[0].keys()))
     writer.writeheader()
     writer.writerows(customer_records)
@@ -528,7 +530,7 @@ for o_idx, c_key in enumerate(order_customer_assignments):
             
         sales_key += 1
 
-with open(f"{DATA_DIR}\\raw_fact_sales.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_fact_sales.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(sales_records[0].keys()))
     writer.writeheader()
     writer.writerows(sales_records)
@@ -595,7 +597,7 @@ for s in selected_return_sales:
     })
     return_key += 1
 
-with open(f"{DATA_DIR}\\raw_fact_returns.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(DATA_DIR, "raw_fact_returns.csv"), "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=list(return_records[0].keys()))
     writer.writeheader()
     writer.writerows(return_records)

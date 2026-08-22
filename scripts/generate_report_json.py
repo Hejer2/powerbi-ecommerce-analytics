@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Professional Enterprise Layout & Visual Design Generator
 Generates pixel-perfect, aligned 5-page E-Commerce Analytics Dashboard matching Power BI PBIP specifications.
@@ -6,7 +7,7 @@ Generates pixel-perfect, aligned 5-page E-Commerce Analytics Dashboard matching 
 import json
 import os
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 REPORT_DIR = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Report")
 REPORT_JSON_PATH = os.path.join(REPORT_DIR, "report.json")
 

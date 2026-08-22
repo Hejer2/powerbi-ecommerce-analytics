@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Real Runtime Power BI Desktop Verifier
 Executes real PBIDesktop launch with PBIP project, monitors processes (PBIDesktop, msmdsrv, Mashup),
@@ -11,7 +12,7 @@ import glob
 import datetime
 
 PBI_EXE = r"C:\Program Files\Microsoft Power BI Desktop\bin\PBIDesktop.exe"
-PBIP_PATH = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project\E-Commerce Analytics.pbip"
+PBIP_PATH = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project", "E-Commerce Analytics.pbip")
 LOCAL_APPDATA = os.environ.get("LOCALAPPDATA", r"C:\Users\user\AppData\Local")
 TRACES_DIR = os.path.join(LOCAL_APPDATA, r"Microsoft\Power BI Desktop\Traces")
 

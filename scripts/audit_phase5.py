@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 """
 Apex Retail Group - Phase 5 Final Audit & Deep DAX Logic Verification
 Verifies all 32 DAX measures, 11 relationships, filter context transitions,
@@ -8,10 +10,10 @@ import csv
 import datetime
 from collections import defaultdict
 
-PROCESSED_DIR = r"c:\Users\user\.gemini\antigravity\scratch\BI\data\processed"
+PROCESSED_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "processed")
 
 def load_csv(filename):
-    with open(f"{PROCESSED_DIR}\\{filename}", "r", encoding="utf-8") as f:
+    with open(os.path.join(PROCESSED_DIR, filename), "r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         return list(reader)
 

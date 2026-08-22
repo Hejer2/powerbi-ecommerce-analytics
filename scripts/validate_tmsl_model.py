@@ -9,12 +9,12 @@ and PBIP artifact references against Power BI Desktop TMSL specifications.
 import json
 import os
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 BIM_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")
 PBIP_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.pbip")
 PBIR_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Report", "definition.pbir")
 PBIDATASET_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "definition.pbidataset")
-RAW_DATA_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+RAW_DATA_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 
 print("=" * 80)
 print("TMSL MODEL & PBIP PROJECT SCHEMA VALIDATION")

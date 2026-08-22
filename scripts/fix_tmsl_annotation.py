@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Fix TMSL model.expressions annotation property
 Removes unsupported singular 'annotation' property inside model.expressions
@@ -7,7 +8,7 @@ and performs comprehensive structural TMSL validation.
 import json
 import os
 
-BIM_PATH = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project\E-Commerce Analytics.Dataset\model.bim"
+BIM_PATH = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project", "E-Commerce Analytics.Dataset", "model.bim")
 
 with open(BIM_PATH, "r", encoding="utf-8") as f:
     bim_data = json.load(f)

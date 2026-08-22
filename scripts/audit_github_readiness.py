@@ -7,7 +7,7 @@ import os
 import re
 from pathlib import Path
 
-WORKSPACE = r"C:\Users\user\.gemini\antigravity\scratch\BI"
+WORKSPACE = str(Path(__file__).resolve().parent.parent)
 
 print("=" * 80)
 print("GITHUB READINESS & WORKSPACE DIRECTORY AUDIT")

@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - PBIP Schema Comparison Script
 Compares Current PBIP Project against Known-Good Microsoft PBIP V3 Specification
@@ -7,7 +8,7 @@ for Power BI Desktop 2.157.879.0.
 import json
 import os
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 BIM_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")
 REPORT_DIR = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Report")
 REPORT_JSON_PATH = os.path.join(REPORT_DIR, "report.json")

@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Search Power BI Desktop trace logs for critical error keywords
 """

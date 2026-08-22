@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Deep Power Query M Partition & CSV Source Diagnostic Script
 """
@@ -7,9 +8,9 @@ import os
 import csv
 from collections import defaultdict
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 BIM_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")
-RAW_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+RAW_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 
 with open(BIM_PATH, "r", encoding="utf-8") as f:
     bim_data = json.load(f)

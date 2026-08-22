@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Comprehensive Diagnostic of Zone/Location Measures and Visuals
 Inspects model.bim, report.json, DimLocation fields, relationships, and DAX measure behavior.
@@ -8,11 +9,11 @@ import os
 import csv
 from collections import defaultdict
 
-PROJECT_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
 BIM_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")
 REPORT_JSON_PATH = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Report", "report.json")
-RAW_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
-PROCESSED_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\data\processed"
+RAW_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
+PROCESSED_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "processed")
 
 print("=" * 80)
 print("DIAGNOSTIC REPORT: ZONE & LOCATION MEASURES, RELATIONSHIPS & VISUALS")

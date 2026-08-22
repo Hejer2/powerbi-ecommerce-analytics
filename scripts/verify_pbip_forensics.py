@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Forensic PBIP & Model.bim Verification Script (Audited & Updated)
 Strict validation of Power BI Project metadata, tables, partitions,
@@ -7,8 +8,8 @@ relationships, DAX measures, and parameter expressions.
 import json
 import os
 
-PROJECT_DIR = r"c:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
-RAW_DATA_PATH = r"c:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
+RAW_DATA_PATH = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 
 print("=" * 80)
 print("FORENSIC VERIFICATION OF FIXED POWER BI PROJECT (.PBIP) & MODEL.BIM")

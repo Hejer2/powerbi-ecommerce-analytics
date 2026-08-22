@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Power BI Project (.pbip) & Model.bim Generator (Clean & Robust)
 """
@@ -5,8 +6,8 @@ Apex Retail Group - Power BI Project (.pbip) & Model.bim Generator (Clean & Robu
 import json
 import os
 
-PROJECT_DIR = r"c:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
-RAW_DATA_PATH = r"c:\Users\user\.gemini\antigravity\scratch\BI\data\raw".replace("\\", "/")
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
+RAW_DATA_PATH = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw").replace("\\", "/")
 
 os.makedirs(os.path.join(PROJECT_DIR, "E-Commerce Analytics.Report"), exist_ok=True)
 os.makedirs(os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset"), exist_ok=True)

@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 """
 Inspect enum values and exact representation for PowerBIDataSourceVersion
 """

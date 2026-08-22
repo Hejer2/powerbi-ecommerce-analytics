@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 """
 Search assemblies in PBIDesktop for ThrowIfNotV3Model and ModelingQueryAdapter
 """

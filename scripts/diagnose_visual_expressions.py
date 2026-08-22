@@ -8,7 +8,7 @@ Inspects all objects, fills, colors, font sizes, and titles across all visuals i
 import json
 import os
 
-REPORT_JSON_PATH = r"C:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project\E-Commerce Analytics.Report\report.json"
+REPORT_JSON_PATH = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project", "E-Commerce Analytics.Report", "report.json")
 
 with open(REPORT_JSON_PATH, "r", encoding="utf-8") as f:
     report_data = json.load(f)

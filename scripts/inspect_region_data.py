@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Region Field & Value Inspection Script
 Analyzes distinct values of DimLocation[Region], mapping to Country, Location counts,
@@ -8,7 +9,7 @@ import os
 import csv
 from collections import defaultdict
 
-RAW_DIR = r"C:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+RAW_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 
 with open(os.path.join(RAW_DIR, "raw_dim_location.csv"), "r", encoding="utf-8") as f:
     locs = list(csv.DictReader(f))

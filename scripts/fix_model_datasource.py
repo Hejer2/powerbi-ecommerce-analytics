@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Apex Retail Group - Fix PBIP model.bim Data Source Credential Error
 Removes problematic 'dataSources' block that triggers PFE_TM_DS_STRUCTURED_MISSING_CREDENTIAL
@@ -7,8 +8,8 @@ and adds standard M Parameter 'FolderPath' under 'expressions'.
 import json
 import os
 
-PROJECT_DIR = r"c:\Users\user\.gemini\antigravity\scratch\BI\powerbi_project"
-RAW_DATA_PATH = r"c:\Users\user\.gemini\antigravity\scratch\BI\data\raw"
+PROJECT_DIR = os.path.join(str(Path(__file__).resolve().parent.parent), "powerbi_project")
+RAW_DATA_PATH = os.path.join(str(Path(__file__).resolve().parent.parent), "data", "raw")
 RAW_PATH_ESCAPED = RAW_DATA_PATH.replace("\\", "\\\\")
 
 bim_file = os.path.join(PROJECT_DIR, "E-Commerce Analytics.Dataset", "model.bim")

@@ -1,3 +1,4 @@
+from pathlib import Path
 """
 Search all binary DLL files in Power BI Desktop bin for target symbols
 """
